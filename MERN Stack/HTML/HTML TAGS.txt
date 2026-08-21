@@ -1,0 +1,12 @@
+Types of tags
+    < > : opening
+    </ > : closing
+    < /> :self closing  
+
+lorem (used to generate random content)
+loren'number' (used to generate limited random content)
+
+COMENTS
+    >> <!-- --> (ctrl+/)
+
+id = " " (Attribute) and it is present in the opening tag
