@@ -1,0 +1,57 @@
+CONFIG COMMANDS
+    >>git config --global user.name " "
+    >>git config --global user.gmail " "
+    >>git config --global --unset-all user.name " "
+    >>git config --global --unset-all user.gmail " "
+
+pwd - present working directory
+cd 'path' - change directory
+mkdir 'file name' - make new file
+touch 'file name' - access file
+ls - lists files present
+cat 'file name'- used to display contents of the file
+echo "content" >> 'file name' - used to add contnet to file
+
+NORMAL COMMANDS
+    >>git init - used to initialize the directory to be tracked
+    >>git add - used to add directory to be tracked
+    >>git status - used to check status 
+    >>git tag 'tag name' - used to add tags
+    >>git show 'tag name' - used to show contents of tag
+
+COMMIT COMMANDS
+    >>git commit -m "message" - used to commit changes
+    >>git commit --allow-empty --author="name<gamil>" -m "message"
+    >>git revert 
+
+LOG COMMANDS
+    >>git log - used to check logs
+    >>git log --oneline - gives log in short 
+    >>git log --oneline --pretty=format:
+        %h - commit id
+        %an - name
+        %ad - date and time
+        %s - commit message
+    >>git log --author="name" --since="date and time" --until="date and time"
+    >>git log -n 'number' (shows that number of commit details from the last commit)
+
+BRANCHES COMMANDS
+    >>git branch "branch name"
+    >>git checkout "branch name"
+    >>git checkout -b "branch name"
+    >>git merge "branch name"
+
+STASH COMMANDS
+    >>git stash
+    >>git stash apply
+    >>git stash drop
+    >>git stash list
+
+GITHUB COMMANDS
+    >>git clone "github repo link"
+    >>git fetch origin
+    >>git rebase origin
+    >>git push origin "branch"
+
+CHERRY PIC COMMANDS
+    >>git cherry-pick 'commit id from'^..'commit id to'
