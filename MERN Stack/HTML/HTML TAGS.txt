@@ -10,3 +10,82 @@ COMENTS
     >> <!-- --> (ctrl+/)
 
 id = " " (Attribute) and it is present in the opening tag
+lang - " " (it helps to define the language)
+
+HEAD tags
+    >> <head> </head>
+    >> <title> </titel>
+    >> <meta> </meta>
+
+TEXT FORMATERS
+    >> <h> </h> 
+        heading tag, it goes from 1 - 9
+    >> <p> </p>
+        paragraph tag
+    >> <hr/>
+        used for horizontal line
+    >> <br/>
+        used to create a line break
+    >> <b> </b>
+        used to make words bold
+    >> <i> </i>
+        used to make words bold
+    >> <u> </u>
+        used to underline words
+    >> <sup> </sup>
+        used to make words super script
+    >> <sub> </sub>
+        used to make words sub script
+    >> <mark> </mark>
+        used to mark/highlighted words
+    >> <del> </del>
+        used to strik out words
+
+    more tags are there you can check out MDN website
+
+IMAGE TAGS 
+    >> <img/>
+        src = " " 
+            you can add local or online image link to display your image
+            for local image it should be present in for project folder
+        alt = " "
+            if the src image is not working this will be used
+        width = " "
+            used to change the width of the image
+        hight = " "
+            used to change the hight of the image
+        align = " "
+            used to change where the image is displayed
+        
+LIST TAGS 
+    li is used for ul and ol
+
+    >> <li> </li> - list item
+        li*'number' is used for creating that number of li tags
+    >> <ul> </ul> - unordered list
+        it displays the items in bullet points
+
+        using <ul type = " "> is used to get different bullet Types
+            disc - dot (default)
+            circle 
+            square
+            none
+
+    >> <ol> </ol> - ordered list
+        it displays the items in numbers
+
+        using <ol reversed = "true"> is used to displays the items in reversed numbers
+
+        using <ol start = " "> is used to start the list from that perticular number
+
+        using <ol type = " "> is used to get different numbering Types 
+            1 - numbers (default)
+            a/A - alphabets
+            i/I - roman numbers
+    
+    dd and dt is used for dl and they are a pair where dt is a key
+    >> <dt> </dt> - definition term
+
+    >> <dd> </dd> - definition discription
+
+    >> <dl> </dl> - definition list
