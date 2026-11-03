@@ -89,3 +89,47 @@ LIST TAGS
     >> <dd> </dd> - definition discription
 
     >> <dl> </dl> - definition list
+
+TABLES TAGS
+    <table> </table>
+        using  border - nothing, soild
+
+    >> <tb> </tb> - table data / column
+
+    >> <tr> </tr> - table row
+
+    >> <th> </th> - table heading
+
+    >> <thead> </thead> - table head 
+
+    >> <tbody> </tbody> - table body
+
+    >> <tfoot> </tfoot> - table footer
+
+    >> <caption> </caption> - table caption/tittle
+
+    >> <colgroup> </colgroup> - used to group column
+
+    >> <col> - used in colgroup to make changes in the column 
+        use span "" to define how many colums you want to group
+
+    >> rowspan = " " - used to group a rows of cells but the defalut will not show any changes 
+
+    >> colspan = " "- used to group a columns of cells but the defalut will not show any changes  
+
+ANCHOR TAG
+    >> <a href = " "> Text </a>
+
+    >> href = "#id" it will lead you to the id of the same page
+
+    >> href = "#" or " " will lead you back to the same page
+
+    >> href = "mailto:email@gmail.com" will lead you to that gmail
+
+    >>href = "tel: phone no" will lead you to phone app with that number
+
+    >> target = "blank" will load the page on an other tab
+
+    >> target = "self" will load the page on the same tab
+
+FORM TAG
